@@ -1,0 +1,6 @@
+package com.example.spring_security.enums;
+
+public enum Role{
+    ADMIN,
+    CUSTOMER
+}
